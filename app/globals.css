@@ -1,0 +1,45 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx566\tx1133\tx1700\tx2267\tx2834\tx3401\tx3968\tx4535\tx5102\tx5669\tx6236\tx6803\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400;500&family=Outfit:wght@300;400;500;600&display=swap');\
+\
+*, *::before, *::after \{ box-sizing: border-box; margin: 0; padding: 0; \}\
+\
+:root \{\
+  --black: #0a0a0a;\
+  --white: #f7f5f0;\
+  --off-white: #f0ede6;\
+  --grey-100: #e8e4dc;\
+  --grey-200: #d1ccc0;\
+  --grey-400: #9c9589;\
+  --grey-600: #5a554c;\
+  --grey-800: #2d2a25;\
+  --accent: #c8b89a;\
+  --accent-dark: #8a7660;\
+  --green: #2d6a4f;\
+  --green-light: #d8f3dc;\
+  --red: #9b2226;\
+  --red-light: #fde8e8;\
+  --font-display: 'DM Serif Display', Georgia, serif;\
+  --font-body: 'Outfit', sans-serif;\
+  --font-mono: 'DM Mono', monospace;\
+  --radius: 4px;\
+  --radius-lg: 8px;\
+  --shadow: 0 1px 3px rgba(10,10,10,0.08);\
+  --shadow-md: 0 4px 12px rgba(10,10,10,0.10);\
+\}\
+\
+html \{ font-size: 16px; -webkit-font-smoothing: antialiased; \}\
+body \{ background: var(--white); color: var(--black); font-family: var(--font-body); font-weight: 400; line-height: 1.6; min-height: 100vh; \}\
+h1, h2, h3 \{ font-family: var(--font-display); font-weight: 400; line-height: 1.2; \}\
+a \{ color: inherit; text-decoration: none; \}\
+input, textarea, select, button \{ font-family: var(--font-body); font-size: 15px; \}\
+button \{ cursor: pointer; border: none; background: none; \}\
+::selection \{ background: var(--accent); color: var(--black); \}\
+::-webkit-scrollbar \{ width: 6px; \}\
+::-webkit-scrollbar-track \{ background: var(--off-white); \}\
+::-webkit-scrollbar-thumb \{ background: var(--grey-200); border-radius: 3px; \}}
